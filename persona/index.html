@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Navarun Mallick's portfolio: web applications, data analysis projects, education, leadership, and contact details."
+    >
+    <title>Navarun Mallick | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <canvas id="burstCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header" data-header>
+      <a class="brand-mark" href="#home" aria-label="Go to home">
+        <span class="brand-slash"></span>
+        <span>Navarun Mallick</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav" data-nav-toggle>
+        <span class="sr-only">Toggle navigation</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" data-nav>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#timeline">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="intro-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Mechanical Engineering // Data Science // IIT Dhanbad & Madras</p>
+          <h1 id="intro-title">
+            Navarun Mallick.
+            <span>Analyzes Data.</span>
+          </h1>
+          <p class="hero-summary">
+            B.Tech Mechanical Engineering student at IIT (ISM) Dhanbad and BSc Data Science and Programming learner at
+            IIT Madras, building Flask, analytics, and full stack applications.
+          </p>
+          <section class="responsibility-strip" aria-labelledby="responsibility-title">
+            <p class="responsibility-label" id="responsibility-title">Leadership & Activities</p>
+            <ul>
+              <li>
+                <strong>English Editor</strong>
+                <span>Delhi Public School — supervised the annual magazine</span>
+              </li>
+              <li>
+                <strong>Writing Wing Head</strong>
+                <span>IIT ISM Dhanbad — mentored 30 people over 2 years</span>
+              </li>
+              <li>
+                <strong>Interests</strong>
+                <span>Writing, debating, synthesizer, harmonica, gaming, tennis, swimming</span>
+              </li>
+            </ul>
+          </section>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="action-button primary" href="#work">View Work</a>
+            <a class="action-button secondary" href="https://github.com/DeadWolf666" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+
+        <div class="profile-poster" aria-label="Profile snapshot">
+          <div class="poster-backdrop"></div>
+          <div class="portrait-cutout">
+            <div class="portrait-initials">NM</div>
+          </div>
+          <span class="stat-strip top">Greater Noida West // Student</span>
+          <span class="stat-strip bottom">Python / Flask / Vue</span>
+        </div>
+      </section>
+
+      <section class="section-block intro-band" aria-label="Quick profile">
+        <p>
+          Based in Greater Noida West, Uttar Pradesh. Focused on web applications, data analysis, and practical full
+          stack projects.
+        </p>
+      </section>
+
+      <section class="section-block" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="section-kicker">Projects</p>
+          <h2 id="work-title">What I've Built</h2>
+        </div>
+
+        <div class="project-grid" data-project-grid>
+          <article class="project-card" data-category="data-science">
+            <div class="project-number">01</div>
+            <p class="project-type">Data Science</p>
+            <h3>Financial Analysis for NGO</h3>
+            <p>
+              Analyzed donations and social media engagement for National Association for the Blind, New Delhi, using
+              statistical techniques and machine learning models.
+            </p>
+            <div class="project-tags" aria-label="Tech stack">
+              <span>Python</span>
+              <span>pandas</span>
+              <span>LightGBM</span>
+            </div>
+            <a href="../Financial Analysis of Donations for the National Association of the Blind.docx" target="_blank" rel="noreferrer">View Report</a>
+          </article>
+
+          <article class="project-card" data-category="fullstack">
+            <div class="project-number">02</div>
+            <p class="project-type">Full Stack</p>
+            <h3>TalentGenie HR Platform</h3>
+            <p>
+              AI-powered HR management platform with recruitment, analytics, wellness tools, learning paths, and a
+              Vue and Flask architecture.
+            </p>
+            <div class="project-tags" aria-label="Tech stack">
+              <span>Vue 3</span>
+              <span>Flask</span>
+              <span>Tailwind CSS</span>
+            </div>
+            <a href="https://github.com/DeadWolf666/soft-engg-project-sep-2025-se-SEP-40" target="_blank" rel="noreferrer">View source</a>
+          </article>
+
+          <article class="project-card" data-category="flask">
+            <div class="project-number">03</div>
+            <p class="project-type">Flask</p>
+            <h3>Blog-Lite - Lightweight Blogging App</h3>
+            <p>
+              A lightweight blogging application built with Flask and SQLite3, featuring user authentication, post creation, and a clean MVC structure.
+            </p>
+            <div class="project-tags" aria-label="Tech stack">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>SQLite3</span>
+            </div>
+            <a href="https://github.com/DeadWolf666/Blog-Lite---Lightweight-Blogging-Application" target="_blank" rel="noreferrer">View source</a>
+          </article>
+
+          <article class="project-card" data-category="vue">
+            <div class="project-number">04</div>
+            <p class="project-type">Flask + Vue</p>
+            <h3>Quizzards</h3>
+            <p>
+              A lightweight web application serving custom quizzes, built with Flask, Vue.js, and SQLite3. Features quiz creation, timed sessions, and user management.
+            </p>
+            <div class="project-tags" aria-label="Tech stack">
+              <span>Vue.js</span>
+              <span>Flask</span>
+              <span>SQLite3</span>
+            </div>
+            <a href="https://github.com/DeadWolf666/Quizzards" target="_blank" rel="noreferrer">View source</a>
+          </article>
+
+          <article class="project-card" data-category="frontend">
+            <div class="project-number">05</div>
+            <p class="project-type">Frontend</p>
+            <h3>Studio Ishcha</h3>
+            <p>
+              A website template for Studio Ishcha, built with modern frontend tooling. Clean design with a focus on responsive layout and visual polish.
+            </p>
+            <div class="project-tags" aria-label="Tech stack">
+              <span>JavaScript</span>
+              <span>HTML/CSS</span>
+              <span>Vercel</span>
+            </div>
+            <a href="https://github.com/DeadWolf666/Studio-Ishcha" target="_blank" rel="noreferrer">View source</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block skill-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="section-kicker">Loadout</p>
+          <h2 id="skills-title">What I Use</h2>
+        </div>
+
+        <div class="skill-layout">
+          <div class="skill-panel">
+            <h3>Languages</h3>
+            <ul>
+              <li>Python</li>
+              <li>C</li>
+              <li>C++</li>
+              <li>Java</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div class="skill-panel accent">
+            <h3>Backend</h3>
+            <ul>
+              <li>Flask</li>
+              <li>REST APIs</li>
+              <li>SQLite3</li>
+              <li>Redis</li>
+              <li>Celery</li>
+            </ul>
+          </div>
+          <div class="skill-panel">
+            <h3>Data + AI</h3>
+            <ul>
+              <li>pandas</li>
+              <li>LightGBM</li>
+              <li>scikit-learn</li>
+              <li>NumPy</li>
+              <li>Matplotlib</li>
+            </ul>
+          </div>
+          <div class="skill-panel">
+            <h3>Frontend + Ops</h3>
+            <ul>
+              <li>HTML/CSS</li>
+              <li>Vue.js</li>
+              <li>Bootstrap</li>
+              <li>Git</li>
+              <li>Docker</li>
+              <li>Linux</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block timeline-section" id="timeline" aria-labelledby="timeline-title">
+        <div class="section-heading">
+          <p class="section-kicker">Story Arc</p>
+          <h2 id="timeline-title">Experience</h2>
+        </div>
+
+        <ol class="timeline">
+          <li>
+            <span>2026</span>
+            <p>
+              BSc in Data Science and Programming at IIT Madras, Tamil Nadu (Online), with a 7.36 CGPA and an ongoing
+              program through August 2026.
+            </p>
+          </li>
+          <li>
+            <span>2025</span>
+            <p>
+              BTech in Mechanical Engineering at IIT (ISM) Dhanbad, Jharkhand, with a 6.0 CGPA completed in July 2025.
+            </p>
+          </li>
+          <li>
+            <span>2020</span>
+            <p>
+              Delhi Public School, Indirapuram, Ghaziabad, completed with 96.0% in April 2020.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title">Get in touch.</h2>
+          <p>
+            Based in Greater Noida West, Uttar Pradesh. Reach out about web apps, data analysis, or automation work.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a
+            class="action-button primary"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=navarun2001%40gmail.com&su=Portfolio%20Contact"
+            target="_blank"
+            rel="noreferrer"
+          >Email</a>
+          <a class="action-button secondary" href="tel:+919311233301">Phone</a>
+          <a class="action-button secondary" href="https://github.com/DeadWolf666" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="action-button secondary" href="https://www.instagram.com/the_navarun/" target="_blank" rel="noreferrer">Instagram</a>
+          <a class="action-button secondary" href="#work">Projects</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

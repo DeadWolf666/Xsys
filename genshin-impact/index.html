@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Navarun Mallick's elemental adventure portfolio: web applications, data analysis projects, education, leadership, and contact."
+    >
+    <title>Navarun Mallick | Elemental Adventure Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <canvas id="elementCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-compass" aria-hidden="true"></span>
+        <span>Navarun's Adventurer Log</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav" data-nav-toggle>
+        <span class="sr-only">Toggle navigation</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" data-nav>
+        <a href="#commissions">Commissions</a>
+        <a href="#elements">Elements</a>
+        <a href="#journey">Journey</a>
+        <a href="#guild">Guild</a>
+        <a href="#waypoint">Waypoint</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Adventurer Rank // Mechanical Engineering // Data Science // IIT Madras</p>
+          <h1 id="hero-title">Navarun Mallick</h1>
+          <p class="hero-lede">
+            B.Tech Mechanical Engineering student at IIT (ISM) Dhanbad and BSc Data Science and Programming learner at
+            IIT Madras, building Flask, analytics, and quizzing/blogging applications.
+          </p>
+          <div class="element-row" aria-label="Core strengths">
+            <span><strong>Wind</strong> APIs</span>
+            <span><strong>Stone</strong> Ops</span>
+            <span><strong>Spark</strong> AI</span>
+            <span><strong>Tide</strong> Cloud</span>
+          </div>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#commissions">Open Commissions</a>
+            <a class="button secondary" href="../CV.docx">View Resume</a>
+          </div>
+        </div>
+
+        <aside class="adventurer-panel" aria-label="Adventurer profile">
+          <div class="constellation-map" aria-hidden="true">
+            <span class="star main"></span>
+            <span class="star side"></span>
+            <span class="star flare"></span>
+            <span class="route"></span>
+          </div>
+          <div class="profile-card">
+            <p class="card-label">Adventurer Profile</p>
+            <div class="vision-ring">
+              <span>DJ</span>
+            </div>
+            <h2>Platform Adventurer</h2>
+            <dl>
+              <div>
+                <dt>Role</dt>
+                <dd>Backend / Platform</dd>
+              </div>
+              <div>
+                <dt>Party</dt>
+                <dd>Java, Python, React, OCI</dd>
+              </div>
+              <div>
+                <dt>Region</dt>
+                <dd>Greater Noida West, Uttar Pradesh</dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </section>
+
+      <section class="profile-strip" aria-label="Profile">
+          <p>
+            Based in Greater Noida West, Uttar Pradesh. Focused on web applications, data analysis, and practical full
+            stack projects.
+          </p>
+      </section>
+
+      <section class="section-block" id="commissions" aria-labelledby="commissions-title">
+        <div class="section-heading">
+          <p>Daily Commissions</p>
+          <h2 id="commissions-title">GitHub Projects</h2>
+        </div>
+
+        <div class="filter-bar" aria-label="Project filters">
+          <button class="filter-button is-active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="ai">AI</button>
+          <button class="filter-button" type="button" data-filter="blockchain">Blockchain</button>
+          <button class="filter-button" type="button" data-filter="react">React</button>
+          <button class="filter-button" type="button" data-filter="frontend">Frontend</button>
+        </div>
+
+        <div class="commission-grid" data-project-grid>
+          <article class="commission-card" data-category="ai backend">
+            <div class="commission-rank">5★</div>
+            <p class="commission-type">AI Research Agent</p>
+            <h3>Web Application for Blogging</h3>
+            <p>
+              Privacy-focused autonomous research assistant using local Ollama models, LangGraph Studio,
+              Tavily/Perplexity search, iterative gap detection, and sourced markdown summaries.
+            </p>
+            <ul>
+              <li>Python</li>
+              <li>LangGraph</li>
+              <li>Ollama</li>
+            </ul>
+            <a href="../CV.docx" target="_blank" rel="noreferrer">Read CV</a>
+          </article>
+
+          <article class="commission-card" data-category="blockchain frontend">
+            <div class="commission-rank">4★</div>
+            <p class="commission-type">Blockchain App</p>
+            <h3>Donation Analysis for NGO</h3>
+            <p>
+              Ethereum-based voting system with admin election setup, voter registration and approval, smart contract
+              deployment, MetaMask flow, and results display.
+            </p>
+            <ul>
+              <li>JavaScript</li>
+              <li>Truffle</li>
+              <li>Ethereum</li>
+            </ul>
+            <a href="../CV.docx" target="_blank" rel="noreferrer">Read CV</a>
+          </article>
+
+          <article class="commission-card" data-category="react frontend">
+            <div class="commission-rank">4★</div>
+            <p class="commission-type">React App</p>
+            <h3>Web Application for Quizzing</h3>
+            <p>
+              Componentized note-keeping app using React state, create/delete note flows, and Material UI components
+              for compact frontend interactions.
+            </p>
+            <ul>
+              <li>React</li>
+              <li>Material UI</li>
+              <li>JavaScript</li>
+            </ul>
+            <a href="../CV.docx" target="_blank" rel="noreferrer">Read CV</a>
+          </article>
+
+          <article class="commission-card" data-category="frontend">
+            <div class="commission-rank">3★</div>
+            <p class="commission-type">Static Frontend</p>
+            <h3>Academic Background</h3>
+            <p>
+              Static storefront concept for The Dude Store, with product navigation, search UI, Bootstrap layout,
+              product cards, and custom visual assets.
+            </p>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Bootstrap</li>
+            </ul>
+            <a href="../CV.docx" target="_blank" rel="noreferrer">Read CV</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block element-section" id="elements" aria-labelledby="elements-title">
+        <div class="section-heading">
+          <p>Elemental Loadout</p>
+          <h2 id="elements-title">Skills</h2>
+        </div>
+        <div class="skill-grid">
+          <article>
+            <span class="skill-sigil wind"></span>
+            <h3>Languages</h3>
+            <p>Java, Python, C++, C, JavaScript, TypeScript, SQL</p>
+          </article>
+          <article>
+            <span class="skill-sigil stone"></span>
+            <h3>Backend</h3>
+            <p>REST APIs, microservices, API design, Dropwizard, Google Guice, Maven, Node.js, Express, Flask</p>
+          </article>
+          <article>
+            <span class="skill-sigil spark"></span>
+            <h3>AI + Data</h3>
+            <p>LangGraph, LangChain, Ollama, Hugging Face, PyTorch, TensorFlow/Keras, scikit-learn, pandas</p>
+          </article>
+          <article>
+            <span class="skill-sigil tide"></span>
+            <h3>Frontend + Ops</h3>
+            <p>React, Redux, React Router, Material UI, Monaco Editor, OCI, Kubernetes, Docker, Playwright, Grafana</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block" id="journey" aria-labelledby="journey-title">
+        <div class="section-heading">
+          <p>Travel Log</p>
+          <h2 id="journey-title">Experience</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <span>2025+</span>
+            <p>
+              BSc in Data Science and Programming at IIT Madras, Tamil Nadu (Online), with a 7.36 CGPA and an ongoing
+              program through August 2026.
+            </p>
+          </li>
+          <li>
+            <span>2024</span>
+            <p>
+              BTech in Mechanical Engineering at IIT (ISM) Dhanbad, Jharkhand, with a 6.0 CGPA completed in July 2025.
+            </p>
+          </li>
+          <li>
+            <span>2023</span>
+            <p>
+              Delhi Public School, Indirapuram, Ghaziabad, completed with 96.0% in April 2020.
+            </p>
+          </li>
+          <li>
+            <span>2020-24</span>
+            <p>
+              B.Tech in Computer Science and Engineering from IIT (ISM) Dhanbad, covering data structures and
+              algorithms, OOP, operating systems, computer networks, DBMS, and software engineering foundations.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section-block guild-section" id="guild" aria-labelledby="guild-title">
+        <div class="section-heading">
+          <p>Guild Records</p>
+          <h2 id="guild-title">Positions of Responsibility</h2>
+        </div>
+        <div class="guild-grid">
+          <article>
+            <p>Admin</p>
+            <h3>Broke Bibliophiles Delhi</h3>
+            <span>Arranged monthly themed book discussions and virtual book-of-the-month talks.</span>
+          </article>
+          <article>
+            <p>Co-Coordinator</p>
+            <h3>IIT (ISM) Book Club</h3>
+            <span>Arranged monthly book discussions and helped organize an event during Srijan.</span>
+          </article>
+          <article>
+            <p>Executive</p>
+            <h3>IIT (ISM) Chess Club</h3>
+            <span>Organized chess competitions among club members.</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block contact-section" id="waypoint" aria-labelledby="waypoint-title">
+        <div class="section-heading">
+          <p>Waypoint</p>
+          <h2 id="waypoint-title">Contact</h2>
+        </div>
+        <p>
+          Based in Greater Noida West, Uttar Pradesh. Reach out about web apps, data analysis, or automation work.
+        </p>
+        <div class="contact-row" aria-label="Contact actions">
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=navarun2001%40gmail.com&su=Portfolio%20Contact"
+            target="_blank"
+            rel="noreferrer"
+          >Email</a>
+          <a href="tel:+91-9311233301">Phone</a>
+          <a href="../CV.docx">Resume</a>
+          <a href="#work">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

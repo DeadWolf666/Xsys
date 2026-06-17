@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Design switcher portfolio for Navarun Mallick, collecting all themed resume variants in one selectable interface."
+    >
+    <title>Navarun Mallick | Portfolio Design Switcher</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="switcher-bar" data-accent="undertale">
+      <a class="brand" href="undertale/index.html" data-open-current>
+        <span class="brand-mark" aria-hidden="true">NM</span>
+        <span>
+          <strong>Navarun Mallick</strong>
+          <small>Resume Designs</small>
+        </span>
+      </a>
+
+      <nav class="design-tabs" aria-label="Select portfolio design" data-design-tabs></nav>
+
+      <div class="switcher-actions">
+        <label class="design-select-label" for="designSelect">Design</label>
+        <select id="designSelect" class="design-select" aria-label="Select portfolio design" data-design-select></select>
+        <a class="open-link" href="undertale/index.html" data-open-current>Open</a>
+      </div>
+    </header>
+
+    <main class="preview-shell">
+      <iframe
+        class="design-frame"
+        src="persona/index.html"
+        title="Undertale portfolio design preview"
+        data-design-frame
+      ></iframe>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
